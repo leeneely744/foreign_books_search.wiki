@@ -1,4 +1,4 @@
 # 機能概要
 
 # モデル
-* Book
+* [Book](model_book)
