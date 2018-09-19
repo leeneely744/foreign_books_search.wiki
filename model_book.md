@@ -1,27 +1,27 @@
 [楽天API](https://webservice.rakuten.co.jp/api/booksforeignbooksearch/#requestURL)から取ってきた洋書のデータ
 
-|      Field       |     Type     | Null | Key |    Default    |         Extra          |
-|------------------|--------------|------|-----|---------------|------------------------|
-| book_id          | int          | No   | PRI | NULL          | auto_increment         |
-| title            | varchar(500) | No   |     | default_title | 洋書タイトル           |
-| title_kana       | varchar(500) | Yes  |     | default_title | 洋書タイトル カナ      |
-| japanese_title   | varchar(500) | Yes  |     |               | 日本語タイトル         |
-| author           | varchar(255) | Yes  |     |               | 著者名                 |
-| author_kana      | varchar(255) | Yes  |     |               | 著者名カナ             |
-| publisher_name   | varchar(255) | Yes  |     |               | 出版社名               |
-| isbn             | int          | No   |     | 0             | ISBNコード             |
-| item_caption     | TEXT         | Yes  |     |               | 商品説明文             |
-| seles_date       | DATE         | Yes  |     |               | 出版年度               |
-| item_price       | int          | No   |     | 0             | 税込み販売価格         |
-| item_url         | varchar(255) | Yes  |     |               | 商品URL                |
-| affiliate_url    | varchar(255) | Yes  |     |               | アフィリエイトURL      |
-| small_image_url  | varchar(255) | Yes  |     |               | 商品画像 小            |
-| medium_image_url | varchar(255) | Yes  |     |               | 商品画像 中            |
-| large_image_url  | varchar(255) | Yes  |     |               | 商品画像 大            |
-| availability     | varchar(2)   | Yes  |     |               | 在庫状況               |
-| review_count     | int          | Yes  |     |               | レビュー件数           |
-| review_average   | varchar(5)   | Yes  |     |               | レビュー平均           |
-| books_genre_id   | varchar(255) | Yes  |     |               | 楽天ブックスジャンルID |
+|      Field       |     Type     | Null | Key |    Default    |     Extra      |          説明          |
+|------------------|--------------|------|-----|---------------|----------------|------------------------|
+| book_id          | int          | No   | PRI | NULL          | auto_increment | ID（自動生成カラム）   |
+| title            | varchar(500) | No   |     | default_title |                | 洋書タイトル           |
+| title_kana       | varchar(500) | Yes  |     | default_title |                | 洋書タイトルカナ       |
+| japanese_title   | varchar(500) | Yes  |     |               |                | 日本語タイトル         |
+| author           | varchar(255) | Yes  |     |               |                | 著者名                 |
+| author_kana      | varchar(255) | Yes  |     |               |                | 著者名カナ             |
+| publisher_name   | varchar(255) | Yes  |     |               |                | 出版社名               |
+| isbn             | int          | No   |     | 0             | unique         | ISBNコード             |
+| item_caption     | TEXT         | Yes  |     |               |                | 商品説明文             |
+| seles_date       | DATE         | Yes  |     |               |                | 出版年度               |
+| item_price       | int          | No   |     | 0             |                | 税込み販売価格         |
+| item_url         | varchar(255) | Yes  |     |               |                | 商品URL                |
+| affiliate_url    | varchar(255) | Yes  |     |               |                | アフィリエイトURL      |
+| small_image_url  | varchar(255) | Yes  |     |               |                | 商品画像小             |
+| medium_image_url | varchar(255) | Yes  |     |               |                | 商品画像中             |
+| large_image_url  | varchar(255) | Yes  |     |               |                | 商品画像大             |
+| availability     | varchar(2)   | Yes  |     |               |                | 在庫状況               |
+| review_count     | int          | Yes  |     |               |                | レビュー件数           |
+| review_average   | varchar(5)   | Yes  |     |               |                | レビュー平均           |
+| books_genre_id   | varchar(255) | Yes  |     |               |                | 楽天ブックスジャンルID |
 
 `rails generate model Book title:text title_kana:text japanese_title:text author:string author_kana:string publisher_name:string isbn:integer item_caption:text seles_date:date item_price:integer item_url:string affiliate_url:string small_image_url:string medium_image_url:string large_image_url:string availability:string review_count:integer review_average:string books_genre_id:string`
 
