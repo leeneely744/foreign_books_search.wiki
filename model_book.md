@@ -25,6 +25,7 @@
 | vocabulary       | int          | Yes  |     | 0             |                | 使用語彙数             |
 | official_url     | varchar(255) | Yes  |     |               |                | 公式サイトの商品URL    |
 | page             | int          | Yes  |     | 0             |                | ページ数               |
+| tags             | varchar(500) | Yes  |     |               |                | タグ                  |
 | other            | varchar(500) | Yes  |     |               |                | その他の情報           |
 
 `rails generate model Book title:text title_kana:text japanese_title:text author:string author_kana:string publisher_name:string isbn:integer item_caption:text seles_date:date item_price:integer item_url:string affiliate_url:string small_image_url:string medium_image_url:string large_image_url:string availability:string review_count:integer review_average:string books_genre_id:string`
