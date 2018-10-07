@@ -31,7 +31,7 @@
 | tags             | varchar(500) | Yes  |     |               |                | タグ                  |
 | other            | varchar(500) | Yes  |     |               |                | その他の情報           |
 
-`rails generate model Book title:text title_kana:text japanese_title:text author:string author_kana:string publisher_name:string isbn:integer item_caption:text seles_date:date item_price:integer item_url:string affiliate_url:string small_image_url:string medium_image_url:string large_image_url:string availability:string review_count:integer review_average:string books_genre_id:string`
+`rails generate model Book title:text title_kana:text japanese_title:text author:string author_kana:string publisher_name:string isbn:integer item_caption:text seles_date:date item_price:integer item_url:string affiliate_url:string small_image_url:string medium_image_url:string large_image_url:string availability:string review_count:integer review_average:string books_genre_id:string vocabulary:integer official_url:string page:integer tags:text other:text`
 
 * varchar(x > 255) = text
 * varchar(x <=255) = string
