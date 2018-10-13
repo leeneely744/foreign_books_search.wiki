@@ -1,6 +1,6 @@
 基本的なデータの集め方
 ・任意のサイトからISBNや使用語彙数などの情報を得る。
-・ISBNをクエリに含めて[楽天API](https://webservice.rakuten.co.jp/api/booksforeignbooksearch/#requestURL)から書籍のデータを得る
+・ISBNをクエリに含めて[楽天ブックス総合検索API](https://webservice.rakuten.co.jp/api/bookstotalsearch/#outputParameter)から書籍のデータを得る
 ・商品説明文などをどうにか文章解析してタグ情報を生成する
 
 |      Field       |     Type     | Null | Key |    Default    |     Extra      |          説明          |
