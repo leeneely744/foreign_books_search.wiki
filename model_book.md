@@ -13,16 +13,11 @@
 | jan              | int          | Yes  |     |               |                | JANコード              |
 | item_caption     | TEXT         | Yes  |     |               |                | 商品説明文             |
 | seles_date       | varchar(25)  | Yes  |     |               |                | 出版年度               |
-| item_price       | int          | No   |     | 0             |                | 税込み販売価格         |
 | item_url         | varchar(500) | Yes  |     |               |                | 商品URL                |
 | affiliate_url    | varchar(500) | Yes  |     |               |                | アフィリエイトURL      |
 | small_image_url  | varchar(500) | Yes  |     |               |                | 商品画像小             |
 | medium_image_url | varchar(500) | Yes  |     |               |                | 商品画像中             |
 | large_image_url  | varchar(500) | Yes  |     |               |                | 商品画像大             |
-| chirayomi_url    | varchar(500) | Yes  |     |               |                | チラよみURL            |
-| availability     | varchar(2)   | Yes  |     |               |                | 在庫状況               |
-| postage_flag     | int          | Yes  |     |               |                | 送料フラグ             |
-| limited_flag     | int          | Yes  |     |               |                | 限定フラグ             |
 | review_count     | int          | Yes  |     |               |                | レビュー件数           |
 | review_average   | varchar(5)   | Yes  |     |               |                | レビュー平均           |
 | books_genre_id   | varchar(255) | Yes  |     |               |                | 楽天ブックスジャンルID |
