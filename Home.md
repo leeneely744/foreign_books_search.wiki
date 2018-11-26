@@ -2,3 +2,4 @@
 
 # モデル
 * [Book](model_book)
+* [Genre](model_genre)
