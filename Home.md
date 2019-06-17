@@ -1,6 +1,9 @@
 # 以下の初期設定が必要
 ## すべての環境
-'.env'というファイルをルートディレクトリに作成し、'RAKUTEN_AFFILIATE_ID'と'RAKUTEN_APPLY_ID'をアプリに登録
+'.env'というファイルをルートディレクトリに作成し、以下の定数を設定する必要がある。
+* RAKUTEN_AFFILIATE_ID(楽天アフィリエイトID)
+* RAKUTEN_APPLY_ID(楽天アプリID)
+* API_URL(GraphQLにアクセスするためのポート情報付きURL)
 
 ## 本番環境
 `config/master.key`というファイルを作成する（.gitignoreに書かれている）
